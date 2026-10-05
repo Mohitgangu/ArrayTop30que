@@ -3,6 +3,10 @@
 // [2,7,11,15]
 // target = 9
 // 2 + 7 = 9
+let left=0
+let right=arr.length-1
+
+
 
 
 

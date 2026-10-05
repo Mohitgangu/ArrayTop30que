@@ -131,6 +131,24 @@
 // [10,50,30,40,20]
 // // 40
 
+// let arr= [10,50,30,40,20]
+// let secondLargest=-Infinity;
+// let largest=-Infinity;
+
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i] > largest){
+//         secondLargest=largest
+//         largest=arr[i]
+//     } else if(arr[i] > secondLargest && arr[i] !==largest){
+//         secondLargest=arr[i]
+//     }
+// }
+// if(secondLargest=== -Infinity){
+//     console.log("No second largest exists in Arr")
+// } else{
+//     console.log("second largest element is:", secondLargest)
+// }
+
 
 
 // Find second smallest element
@@ -143,17 +161,14 @@
 // [1,2,2,3,3,4]
 // // [1,2,3,4]
 
-// let arr=[1,2,2,3,3,4]
-// let set= new Map()
-// let arr1= arr.map()
-// console.log(arr1)
-function duplicate(arr){
+let arr=[1,2,2,3,3,4,4,5]
+// let uniqueArr= [...new Set(arr)]
+// console.log(uniqueArr)
+
+let uniqueArr=[]
 for(let i=0;i<arr.length;i++){
-    if(arr.includes(arr[i])){
-        return arr
+    if(!uniqueArr.includes(arr[i])){
+        uniqueArr.push(arr[i])
     }
 }
-
-}
-console.log(duplicate([1,2,2,3,3,4]))
-
+console.log(uniqueArr)
