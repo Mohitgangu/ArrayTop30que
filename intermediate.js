@@ -42,6 +42,8 @@
 
 
 
+
+
 // Sort an array without using sort()
 
 
@@ -60,6 +62,29 @@
 // [1,2,3,4,5]
 // // [5,1,2,3,4]
 
+function reverse(arr,start,end){
+    while(start < end){
+        let temp=arr[start]
+        arr[start]=arr[end]
+        arr[end]=temp
+
+        start++
+        end--
+    }
+}
+
+let arr=[1,2,3,4,5]
+let k=1
+let n=k%arr.length
+
+reverse(arr,0,arr.length-1)
+reverse(arr,0,n-1)
+reverse(arr,k,arr.length-1)
+
+console.log(arr)
+
+
+
 
 
 
@@ -67,5 +92,28 @@
 
 // [1,2,3,4,5]
 // k = 2
+// function reverse(arr,start,end){
+    
+//     while(start < end){
+//         let temp=arr[start]
+//         arr[start]=arr[end]
+//         arr[end]=temp
 
-// // [3,4,5,1,2]
+//          start++
+
+//          end--
+//     }
+   
+// }
+
+// let arr=[1,2,3,4,5]
+// let k=2
+// let n=k%arr.length
+
+// reverse(arr,0,n-1)
+// reverse(arr,k,arr.length-1)
+// reverse(arr,0,arr.length-1)
+
+// console.log(arr)
+
+// // // [3,4,5,1,2]
