@@ -155,20 +155,37 @@
 // [10,50,30,40,20]
 // // 20
 
+let arr= [10,20,30,40,50]
+let smallest=Infinity;
+let secondSmallest= Infinity
+for(let i=0;i<arr.length;i++){
+    if(arr[i] < smallest){
+        secondSmallest=smallest
+        smallest=arr[i]
+    } else if(arr[i] < secondSmallest && arr[i] !==smallest){
+        secondSmallest=arr[i]
+    }
+}
+if(secondSmallest ===Infinity){
+    console.log("second smallest element not exist")
+}
+else {
+    console.log("second smallest element is", secondSmallest)
+}
 
 // Remove duplicate elements
 
 // [1,2,2,3,3,4]
 // // [1,2,3,4]
 
-let arr=[1,2,2,3,3,4,4,5]
+// let arr=[1,2,2,3,3,4,4,5]
 // let uniqueArr= [...new Set(arr)]
 // console.log(uniqueArr)
 
-let uniqueArr=[]
-for(let i=0;i<arr.length;i++){
-    if(!uniqueArr.includes(arr[i])){
-        uniqueArr.push(arr[i])
-    }
-}
-console.log(uniqueArr)
+// let uniqueArr=[]
+// for(let i=0;i<arr.length;i++){
+//     if(!uniqueArr.includes(arr[i])){
+//         uniqueArr.push(arr[i])
+//     }
+// }
+// console.log(uniqueArr)
